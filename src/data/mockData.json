@@ -1,0 +1,1116 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "System Admin",
+      "email": "admin@lms.com",
+      "role": "admin",
+      "client_id": null,
+      "language": "en",
+      "created_at": "2025-08-01T08:00:00Z"
+    },
+    {
+      "id": 6,
+      "name": "John Doe",
+      "email": "john.doe@email.com",
+      "role": "learner",
+      "client_id": 1,
+      "language": "en",
+      "phone": "+27123456794",
+      "created_at": "2025-07-15T10:30:00Z"
+    },
+    {
+      "id": 7,
+      "name": "Jane Smith",
+      "email": "jane.smith@email.com",
+      "role": "learner",
+      "client_id": 1,
+      "language": "zu",
+      "phone": "+27123456795",
+      "created_at": "2025-07-16T09:15:00Z"
+    },
+    {
+      "id": 8,
+      "name": "Mike Johnson",
+      "email": "mike@abcfarm.com",
+      "role": "client",
+      "client_id": 1,
+      "language": "en",
+      "created_at": "2025-07-10T08:00:00Z"
+    },
+    {
+      "id": 9,
+      "name": "Sarah Williams",
+      "email": "sarah@safetyorg.org",
+      "role": "provider",
+      "client_id": 2,
+      "language": "en",
+      "created_at": "2025-07-05T14:20:00Z"
+    }
+  ],
+  "clients": [
+    {
+      "id": 1,
+      "name": "ABC Farm",
+      "license_type": "50 Users",
+      "license_expiry": "2025-12-31",
+      "active_users": 45,
+      "max_users": 50,
+      "created_at": "2025-01-15T08:00:00Z"
+    },
+    {
+      "id": 2,
+      "name": "NGO SafetyOrg",
+      "license_type": "200 Users",
+      "license_expiry": "2025-03-15",
+      "active_users": 180,
+      "max_users": 200,
+      "created_at": "2024-12-01T08:00:00Z"
+    },
+    {
+      "id": 3,
+      "name": "Green Valley Co-op",
+      "license_type": "30 Users",
+      "license_expiry": "2025-09-30",
+      "active_users": 28,
+      "max_users": 30,
+      "created_at": "2025-02-20T08:00:00Z"
+    }
+  ],
+  "courses": [
+    {
+      "id": 1,
+      "title": "Advanced Chemical Safety Management",
+      "category": "Health & Safety",
+      "created_by": 1,
+      "created_at": "2025-08-01T08:00:00Z",
+      "description": "Comprehensive training on chemical safety protocols, handling procedures, and emergency response in agricultural environments.",
+      "duration_minutes": 120,
+      "chapters": [
+        {
+          "id": 1,
+          "title": "Chemical Hazard Identification",
+          "order": 1,
+          "slides": [
+            {
+              "id": 1,
+              "type": "intro",
+              "title": "Understanding Chemical Hazards",
+              "content": "Chemical hazards are everywhere in agricultural work. Understanding how to identify, assess, and control these hazards is crucial for worker safety and environmental protection.",
+              "image": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=800&h=600&fit=crop",
+              "narration": "Welcome to chemical hazard identification. Today we'll learn how to spot dangerous chemicals in your workplace."
+            },
+            {
+              "id": 2,
+              "type": "content",
+              "title": "Types of Chemical Hazards",
+              "content": "Chemical hazards fall into several categories: Corrosive chemicals that can burn skin and eyes, Toxic substances that can poison the body, Flammable materials that can cause fires, and Reactive chemicals that can explode or create dangerous reactions.",
+              "image": "https://images.unsplash.com/photo-1576086213369-97a306d36557?w=800&h=600&fit=crop",
+              "narration": "There are four main types of chemical hazards we need to be aware of in agricultural settings."
+            },
+            {
+              "id": 3,
+              "type": "content",
+              "title": "Reading Safety Data Sheets",
+              "content": "Safety Data Sheets (SDS) provide critical information about chemicals including: Hazard identification, First aid measures, Handling and storage requirements, and Personal protective equipment needed.",
+              "image": "https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?w=800&h=600&fit=crop",
+              "narration": "Safety Data Sheets are your primary source of information about any chemical you work with."
+            }
+          ],
+          "quiz": {
+            "id": 1,
+            "title": "Chemical Hazard Identification Quiz",
+            "passing_score": 80,
+            "time_limit": 300,
+            "questions": [
+              {
+                "id": 1,
+                "question": "What are the four main categories of chemical hazards?",
+                "options": [
+                  "Corrosive, Toxic, Flammable, Reactive",
+                  "Hot, Cold, Wet, Dry",
+                  "Red, Blue, Green, Yellow",
+                  "Solid, Liquid, Gas, Plasma"
+                ],
+                "correct_answer": 0,
+                "explanation": "The four main chemical hazard categories are Corrosive, Toxic, Flammable, and Reactive chemicals."
+              },
+              {
+                "id": 2,
+                "question": "What document provides detailed safety information about chemicals?",
+                "options": [
+                  "User Manual",
+                  "Safety Data Sheet (SDS)",
+                  "Product Label",
+                  "Instruction Guide"
+                ],
+                "correct_answer": 1,
+                "explanation": "Safety Data Sheets (SDS) contain comprehensive safety information for chemicals."
+              },
+              {
+                "id": 3,
+                "question": "Which type of chemical can cause burns to skin and eyes?",
+                "options": [
+                  "Flammable",
+                  "Reactive",
+                  "Corrosive",
+                  "Toxic"
+                ],
+                "correct_answer": 2,
+                "explanation": "Corrosive chemicals can cause severe burns to skin, eyes, and other body tissues."
+              }
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "title": "Personal Protective Equipment",
+          "order": 2,
+          "slides": [
+            {
+              "id": 4,
+              "type": "intro",
+              "title": "PPE Fundamentals",
+              "content": "Personal Protective Equipment (PPE) is your last line of defense against chemical hazards. Proper selection, use, and maintenance of PPE can save your life.",
+              "image": "https://images.unsplash.com/photo-1584464491033-06628f3a6b7b?w=800&h=600&fit=crop",
+              "narration": "Personal Protective Equipment is essential for chemical safety. Let's learn how to choose and use it properly."
+            },
+            {
+              "id": 5,
+              "type": "content",
+              "title": "Types of PPE for Chemical Work",
+              "content": "Essential PPE includes: Chemical-resistant gloves for hand protection, Safety goggles or face shields for eye protection, Respirators for breathing protection, and Chemical-resistant suits for full body protection.",
+              "image": "https://images.unsplash.com/photo-1609013094839-b0b89ebec0e6?w=800&h=600&fit=crop",
+              "narration": "Different types of PPE protect different parts of your body from chemical exposure."
+            },
+            {
+              "id": 6,
+              "type": "content",
+              "title": "PPE Inspection and Maintenance",
+              "content": "Before each use, inspect PPE for: Cracks, tears, or holes, Chemical contamination or staining, Proper fit and function, and Expiration dates. Clean and store PPE properly after use.",
+              "image": "https://images.unsplash.com/photo-1576673442511-7e39b6545c87?w=800&h=600&fit=crop",
+              "narration": "Regular inspection and maintenance ensures your PPE will protect you when you need it most."
+            }
+          ],
+          "quiz": {
+            "id": 2,
+            "title": "PPE Knowledge Quiz",
+            "passing_score": 80,
+            "time_limit": 300,
+            "questions": [
+              {
+                "id": 4,
+                "question": "What should you check before using PPE?",
+                "options": [
+                  "Only the color",
+                  "Cracks, tears, contamination, and expiration dates",
+                  "Just the size",
+                  "Nothing, just put it on"
+                ],
+                "correct_answer": 1,
+                "explanation": "Always inspect PPE for damage, contamination, proper fit, and expiration before use."
+              },
+              {
+                "id": 5,
+                "question": "What protects your eyes from chemical splashes?",
+                "options": [
+                  "Regular glasses",
+                  "Safety goggles or face shields",
+                  "Contact lenses",
+                  "Sunglasses"
+                ],
+                "correct_answer": 1,
+                "explanation": "Safety goggles and face shields provide proper eye protection from chemical hazards."
+              },
+              {
+                "id": 6,
+                "question": "When should you replace chemical-resistant gloves?",
+                "options": [
+                  "Never",
+                  "Once a year",
+                  "When damaged or contaminated",
+                  "Only when they smell bad"
+                ],
+                "correct_answer": 2,
+                "explanation": "Replace gloves immediately if they're damaged or contaminated to maintain protection."
+              }
+            ]
+          }
+        },
+        {
+          "id": 3,
+          "title": "Emergency Response Procedures",
+          "order": 3,
+          "slides": [
+            {
+              "id": 7,
+              "type": "intro",
+              "title": "Chemical Emergency Response",
+              "content": "Despite best prevention efforts, chemical emergencies can occur. Quick, proper response can prevent injuries, save lives, and minimize environmental damage.",
+              "image": "https://images.unsplash.com/photo-1551601651-2a8555f1a136?w=800&h=600&fit=crop",
+              "narration": "When chemical emergencies happen, your response in the first few minutes is critical."
+            },
+            {
+              "id": 8,
+              "type": "content",
+              "title": "Spill Response Procedures",
+              "content": "For chemical spills: 1. Ensure personal safety first, 2. Evacuate the area if necessary, 3. Contain the spill if safe to do so, 4. Use appropriate cleanup materials, 5. Notify supervisors and authorities, 6. Document the incident.",
+              "image": "https://images.unsplash.com/photo-1581056771107-24ca5f033842?w=800&h=600&fit=crop",
+              "narration": "Follow these six steps for safe chemical spill response."
+            },
+            {
+              "id": 9,
+              "type": "content",
+              "title": "First Aid for Chemical Exposure",
+              "content": "Immediate first aid steps: For skin contact - Remove contaminated clothing and flush with water for 15-20 minutes. For eye contact - Flush with clean water for 15-20 minutes. For inhalation - Move to fresh air immediately. Always seek medical attention after exposure.",
+              "image": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=800&h=600&fit=crop",
+              "narration": "Quick first aid can prevent serious injury from chemical exposure."
+            }
+          ],
+          "quiz": {
+            "id": 3,
+            "title": "Emergency Response Quiz",
+            "passing_score": 80,
+            "time_limit": 300,
+            "questions": [
+              {
+                "id": 7,
+                "question": "What is the first priority in a chemical emergency?",
+                "options": [
+                  "Clean up the spill",
+                  "Call your supervisor",
+                  "Ensure personal safety",
+                  "Take photos"
+                ],
+                "correct_answer": 2,
+                "explanation": "Personal safety is always the first priority in any emergency situation."
+              },
+              {
+                "id": 8,
+                "question": "How long should you flush eyes after chemical contact?",
+                "options": [
+                  "5 minutes",
+                  "10 minutes",
+                  "15-20 minutes",
+                  "30 minutes"
+                ],
+                "correct_answer": 2,
+                "explanation": "Flush eyes with clean water for 15-20 minutes to thoroughly remove chemicals."
+              },
+              {
+                "id": 9,
+                "question": "After chemical exposure, you should:",
+                "options": [
+                  "Continue working",
+                  "Wait to see if symptoms develop",
+                  "Always seek medical attention",
+                  "Just wash your hands"
+                ],
+                "correct_answer": 2,
+                "explanation": "Always seek medical attention after chemical exposure, even if you feel fine."
+              }
+            ]
+          }
+        }
+      ],
+      "final_exam": {
+        "id": 1,
+        "title": "Chemical Safety Management Final Examination",
+        "passing_score": 85,
+        "time_limit": 1800,
+        "questions": [
+          {
+            "id": 10,
+            "question": "Which document is required to understand chemical hazards before use?",
+            "options": [
+              "Product receipt",
+              "Safety Data Sheet (SDS)",
+              "Shipping label",
+              "Purchase order"
+            ],
+            "correct_answer": 1,
+            "explanation": "Safety Data Sheets provide essential hazard information for all chemicals."
+          },
+          {
+            "id": 11,
+            "question": "What type of chemical can cause fires or explosions?",
+            "options": [
+              "Corrosive",
+              "Toxic",
+              "Flammable",
+              "Reactive"
+            ],
+            "correct_answer": 2,
+            "explanation": "Flammable chemicals can easily catch fire and cause explosions."
+          },
+          {
+            "id": 12,
+            "question": "PPE should be inspected:",
+            "options": [
+              "Once a month",
+              "Before each use",
+              "Only when it looks dirty",
+              "Once a year"
+            ],
+            "correct_answer": 1,
+            "explanation": "PPE must be inspected before each use to ensure it will provide proper protection."
+          },
+          {
+            "id": 13,
+            "question": "In a chemical spill, your first action should be:",
+            "options": [
+              "Start cleaning immediately",
+              "Take pictures for documentation",
+              "Ensure your personal safety",
+              "Call the media"
+            ],
+            "correct_answer": 2,
+            "explanation": "Personal safety is always the first priority in any emergency."
+          },
+          {
+            "id": 14,
+            "question": "Chemical-resistant gloves should be replaced when:",
+            "options": [
+              "They change color slightly",
+              "They have any damage or contamination",
+              "They're more than 6 months old",
+              "They feel loose"
+            ],
+            "correct_answer": 1,
+            "explanation": "Any damage or contamination compromises the protective integrity of gloves."
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "title": "Fire Prevention & Emergency Response",
+      "category": "Safety",
+      "created_by": 1,
+      "created_at": "2025-08-01T08:30:00Z",
+      "description": "Complete fire safety training covering prevention, detection, suppression systems, and evacuation procedures for agricultural facilities.",
+      "duration_minutes": 90,
+      "chapters": [
+        {
+          "id": 4,
+          "title": "Fire Science & Prevention",
+          "order": 1,
+          "slides": [
+            {
+              "id": 10,
+              "type": "intro",
+              "title": "Understanding Fire Behavior",
+              "content": "Fire requires three elements to exist: Heat, Fuel, and Oxygen. This is called the fire triangle. Remove any one element, and the fire will go out. Understanding this principle is key to fire prevention and suppression.",
+              "image": "https://images.unsplash.com/photo-1574947006850-8d4997b3d6d0?w=800&h=600&fit=crop",
+              "narration": "Every fire needs three things to survive. Let's learn about the fire triangle and how to break it."
+            },
+            {
+              "id": 11,
+              "type": "content",
+              "title": "Common Fire Hazards in Agriculture",
+              "content": "Agricultural environments contain many fire hazards: Dry vegetation and crops, Fuel storage areas, Electrical equipment, Heat-generating machinery, Chemical storage, and Smoking materials. Regular inspection and maintenance help prevent fires.",
+              "image": "https://images.unsplash.com/photo-1595266866016-bf94f6e53a10?w=800&h=600&fit=crop",
+              "narration": "Farm environments have unique fire risks that require special attention and prevention measures."
+            },
+            {
+              "id": 12,
+              "type": "content",
+              "title": "Fire Prevention Strategies",
+              "content": "Effective fire prevention includes: Proper storage of flammable materials, Regular equipment maintenance, Good housekeeping practices, Electrical safety measures, No-smoking policies in hazardous areas, and Fire-resistant construction materials.",
+              "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=600&fit=crop",
+              "narration": "Prevention is always better than fighting fires. These strategies will help keep your workplace safe."
+            }
+          ],
+          "quiz": {
+            "id": 4,
+            "title": "Fire Prevention Quiz",
+            "passing_score": 80,
+            "time_limit": 300,
+            "questions": [
+              {
+                "id": 15,
+                "question": "What three elements make up the fire triangle?",
+                "options": [
+                  "Heat, Fuel, Oxygen",
+                  "Water, Earth, Air",
+                  "Red, Yellow, Orange",
+                  "Smoke, Flame, Ash"
+                ],
+                "correct_answer": 0,
+                "explanation": "The fire triangle consists of Heat, Fuel, and Oxygen - all three are needed for fire."
+              },
+              {
+                "id": 16,
+                "question": "Which is NOT a common agricultural fire hazard?",
+                "options": [
+                  "Dry vegetation",
+                  "Fuel storage",
+                  "Electrical equipment",
+                  "Water irrigation systems"
+                ],
+                "correct_answer": 3,
+                "explanation": "Water irrigation systems are not fire hazards; they can actually help prevent fires."
+              },
+              {
+                "id": 17,
+                "question": "The best approach to fire safety is:",
+                "options": [
+                  "Having good fire extinguishers",
+                  "Prevention",
+                  "Fast evacuation",
+                  "Calling the fire department quickly"
+                ],
+                "correct_answer": 1,
+                "explanation": "Prevention is always the most effective approach to fire safety."
+              }
+            ]
+          }
+        },
+        {
+          "id": 5,
+          "title": "Fire Detection & Suppression",
+          "order": 2,
+          "slides": [
+            {
+              "id": 13,
+              "type": "intro",
+              "title": "Early Detection Systems",
+              "content": "Early fire detection can save lives and property. Detection systems include smoke detectors, heat detectors, flame detectors, and gas detection systems. Regular testing ensures they work when needed.",
+              "image": "https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=800&h=600&fit=crop",
+              "narration": "The sooner you detect a fire, the better your chances of controlling it safely."
+            },
+            {
+              "id": 14,
+              "type": "content",
+              "title": "Types of Fire Extinguishers",
+              "content": "Different fires require different extinguishers: Class A for ordinary combustibles (wood, paper), Class B for flammable liquids, Class C for electrical fires, Class D for metals, and Class K for cooking oils. Never use water on electrical or oil fires!",
+              "image": "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?w=800&h=600&fit=crop",
+              "narration": "Using the wrong extinguisher can make a fire worse. Learn which type to use for each fire."
+            },
+            {
+              "id": 15,
+              "type": "content",
+              "title": "Using Fire Extinguishers - PASS Method",
+              "content": "Remember PASS when using extinguishers: P - Pull the pin, A - Aim at the base of the fire, S - Squeeze the handle, S - Sweep side to side. Always have an escape route planned before approaching a fire.",
+              "image": "https://images.unsplash.com/photo-1551807124-c8ca7d178b18?w=800&h=600&fit=crop",
+              "narration": "The PASS method helps you remember how to use a fire extinguisher effectively and safely."
+            }
+          ],
+          "quiz": {
+            "id": 5,
+            "title": "Fire Detection & Suppression Quiz",
+            "passing_score": 80,
+            "time_limit": 300,
+            "questions": [
+              {
+                "id": 18,
+                "question": "What does the PASS method help you remember?",
+                "options": [
+                  "Fire prevention steps",
+                  "How to use a fire extinguisher",
+                  "Evacuation procedures",
+                  "First aid for burns"
+                ],
+                "correct_answer": 1,
+                "explanation": "PASS is the method for properly using a fire extinguisher: Pull, Aim, Squeeze, Sweep."
+              },
+              {
+                "id": 19,
+                "question": "Which extinguisher is used for electrical fires?",
+                "options": [
+                  "Class A",
+                  "Class B",
+                  "Class C",
+                  "Class D"
+                ],
+                "correct_answer": 2,
+                "explanation": "Class C extinguishers are specifically designed for electrical fires."
+              },
+              {
+                "id": 20,
+                "question": "When using a fire extinguisher, aim at:",
+                "options": [
+                  "The top of the flames",
+                  "The base of the fire",
+                  "The smoke",
+                  "The ceiling"
+                ],
+                "correct_answer": 1,
+                "explanation": "Always aim at the base of the fire where the fuel source is located."
+              }
+            ]
+          }
+        },
+        {
+          "id": 6,
+          "title": "Evacuation & Emergency Communication",
+          "order": 3,
+          "slides": [
+            {
+              "id": 16,
+              "type": "intro",
+              "title": "Emergency Evacuation Planning",
+              "content": "A well-planned evacuation can save lives during fire emergencies. Every facility needs clear evacuation routes, assembly points, and communication procedures that all workers understand.",
+              "image": "https://images.unsplash.com/photo-1551787171-770e5e40c481?w=800&h=600&fit=crop",
+              "narration": "When fire strikes, seconds count. Proper evacuation planning ensures everyone gets out safely."
+            },
+            {
+              "id": 17,
+              "type": "content",
+              "title": "Evacuation Procedures",
+              "content": "During evacuation: 1. Stay calm and alert others, 2. Use nearest safe exit, 3. Stay low if there's smoke, 4. Feel doors before opening them, 5. Never use elevators, 6. Go to designated assembly area, 7. Report to team leader for headcount.",
+              "image": "https://images.unsplash.com/photo-1569429593808-6970f5d4ec4d?w=800&h=600&fit=crop",
+              "narration": "Follow these seven steps for safe evacuation during a fire emergency."
+            },
+            {
+              "id": 18,
+              "type": "content",
+              "title": "Emergency Communication",
+              "content": "Effective emergency communication includes: Clear alarm systems everyone can hear, Emergency contact numbers posted visibly, Two-way radios for emergency teams, Backup communication methods, and Regular communication drills.",
+              "image": "https://images.unsplash.com/photo-1553884567-0a5c52b1b38d?w=800&h=600&fit=crop",
+              "narration": "Clear communication during emergencies helps coordinate response efforts and saves lives."
+            }
+          ],
+          "quiz": {
+            "id": 6,
+            "title": "Evacuation & Communication Quiz",
+            "passing_score": 80,
+            "time_limit": 300,
+            "questions": [
+              {
+                "id": 21,
+                "question": "During evacuation, if there's smoke you should:",
+                "options": [
+                  "Stand up tall",
+                  "Stay low",
+                  "Hold your breath",
+                  "Run as fast as possible"
+                ],
+                "correct_answer": 1,
+                "explanation": "Stay low during evacuation because smoke and toxic gases rise, and cleaner air is near the floor."
+              },
+              {
+                "id": 22,
+                "question": "Before opening a door during evacuation, you should:",
+                "options": [
+                  "Knock first",
+                  "Look through the keyhole",
+                  "Feel it for heat",
+                  "Open it quickly"
+                ],
+                "correct_answer": 2,
+                "explanation": "Feel doors for heat before opening - a hot door may indicate fire on the other side."
+              },
+              {
+                "id": 23,
+                "question": "After evacuating, you should:",
+                "options": [
+                  "Go home immediately",
+                  "Go to the designated assembly area",
+                  "Return to get personal belongings",
+                  "Drive away quickly"
+                ],
+                "correct_answer": 1,
+                "explanation": "Always go to the designated assembly area so emergency teams can account for everyone."
+              }
+            ]
+          }
+        }
+      ],
+      "final_exam": {
+        "id": 2,
+        "title": "Fire Safety Final Examination",
+        "passing_score": 85,
+        "time_limit": 1500,
+        "questions": [
+          {
+            "id": 24,
+            "question": "The fire triangle consists of:",
+            "options": [
+              "Smoke, Heat, Flame",
+              "Heat, Fuel, Oxygen",
+              "Prevention, Detection, Suppression",
+              "Red, Yellow, Orange"
+            ],
+            "correct_answer": 1,
+            "explanation": "Heat, Fuel, and Oxygen are the three elements needed for fire to exist."
+          },
+          {
+            "id": 25,
+            "question": "Class C fire extinguishers are used for:",
+            "options": [
+              "Ordinary combustibles",
+              "Flammable liquids",
+              "Electrical fires",
+              "Cooking oils"
+            ],
+            "correct_answer": 2,
+            "explanation": "Class C extinguishers are specifically designed for electrical fires."
+          },
+          {
+            "id": 26,
+            "question": "The PASS method stands for:",
+            "options": [
+              "Prevent, Alert, Suppress, Sweep",
+              "Pull, Aim, Squeeze, Sweep",
+              "Plan, Act, Stop, Signal",
+              "Push, Activate, Spray, Stop"
+            ],
+            "correct_answer": 1,
+            "explanation": "PASS stands for Pull the pin, Aim at base, Squeeze handle, Sweep side to side."
+          },
+          {
+            "id": 27,
+            "question": "During evacuation with smoke present, you should:",
+            "options": [
+              "Stand tall to see better",
+              "Stay low where air is cleaner",
+              "Cover your head",
+              "Run as fast as possible"
+            ],
+            "correct_answer": 1,
+            "explanation": "Stay low during evacuation because cleaner air is near the floor level."
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "title": "Environmental Protection & Sustainability",
+      "category": "Environment",
+      "created_by": 1,
+      "created_at": "2025-08-01T09:00:00Z",
+      "description": "Comprehensive environmental training covering waste management, water conservation, soil protection, and sustainable agricultural practices.",
+      "duration_minutes": 100,
+      "chapters": [
+        {
+          "id": 7,
+          "title": "Waste Management & Pollution Prevention",
+          "order": 1,
+          "slides": [
+            {
+              "id": 19,
+              "type": "intro",
+              "title": "Environmental Responsibility",
+              "content": "Environmental protection is everyone's responsibility. Proper waste management and pollution prevention not only protect the environment but also ensure sustainable agricultural practices for future generations.",
+              "image": "https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=800&h=600&fit=crop",
+              "narration": "Environmental protection starts with each individual taking responsibility for their actions."
+            },
+            {
+              "id": 20,
+              "type": "content",
+              "title": "Types of Agricultural Waste",
+              "content": "Agricultural operations produce various types of waste: Organic waste (crop residues, animal waste), Chemical waste (pesticide containers, fertilizer bags), Hazardous waste (batteries, oils, solvents), and General waste (packaging, office materials). Each requires different handling methods.",
+              "image": "https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?w=800&h=600&fit=crop",
+              "narration": "Different types of waste require different management approaches to protect the environment."
+            },
+            {
+              "id": 21,
+              "type": "content",
+              "title": "Waste Reduction Strategies",
+              "content": "The waste hierarchy is Reduce, Reuse, Recycle: Reduce - Use only what you need, buy in appropriate quantities. Reuse - Find new uses for materials before disposing. Recycle - Process materials into new products. Proper disposal is the last resort.",
+              "image": "https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=800&h=600&fit=crop",
+              "narration": "Follow the waste hierarchy: Reduce first, then reuse, then recycle, and finally dispose properly."
+            }
+          ],
+          "quiz": {
+            "id": 7,
+            "title": "Waste Management Quiz",
+            "passing_score": 80,
+            "time_limit": 300,
+            "questions": [
+              {
+                "id": 28,
+                "question": "What is the correct order of the waste hierarchy?",
+                "options": [
+                  "Recycle, Reduce, Reuse",
+                  "Reduce, Reuse, Recycle",
+                  "Reuse, Recycle, Reduce",
+                  "Dispose, Reduce, Reuse"
+                ],
+                "correct_answer": 1,
+                "explanation": "The waste hierarchy is Reduce first, then Reuse, then Recycle."
+              },
+              {
+                "id": 29,
+                "question": "Pesticide containers are classified as:",
+                "options": [
+                  "Organic waste",
+                  "General waste",
+                  "Chemical waste",
+                  "Recyclable waste"
+                ],
+                "correct_answer": 2,
+                "explanation": "Pesticide containers are chemical waste and require special handling and disposal."
+              },
+              {
+                "id": 30,
+                "question": "The best approach to waste management is:",
+                "options": [
+                  "Incineration",
+                  "Landfill disposal",
+                  "Prevention and reduction",
+                  "Ocean dumping"
+                ],
+                "correct_answer": 2,
+                "explanation": "Prevention and reduction are always the best approaches to waste management."
+              }
+            ]
+          }
+        },
+        {
+          "id": 8,
+          "title": "Water Conservation & Protection",
+          "order": 2,
+          "slides": [
+            {
+              "id": 22,
+              "type": "intro",
+              "title": "Water - Our Most Precious Resource",
+              "content": "Water is essential for all life and agricultural production. With increasing global water scarcity, conservation and protection of water resources is critical for sustainable agriculture and environmental health.",
+              "image": "https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=800&h=600&fit=crop",
+              "narration": "Water is life. Every drop we save today helps ensure water availability for the future."
+            },
+            {
+              "id": 23,
+              "type": "content",
+              "title": "Water Conservation Techniques",
+              "content": "Effective water conservation includes: Drip irrigation systems for efficient watering, Rainwater harvesting and storage, Mulching to reduce evaporation, Soil moisture monitoring, Drought-resistant crop varieties, and Fixing leaks promptly.",
+              "image": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=800&h=600&fit=crop",
+              "narration": "These conservation techniques can significantly reduce water usage while maintaining productivity."
+            },
+            {
+              "id": 24,
+              "type": "content",
+              "title": "Preventing Water Contamination",
+              "content": "Protect water sources by: Proper storage and handling of chemicals, Creating buffer zones near water bodies, Managing animal waste properly, Preventing soil erosion, Regular testing of water quality, and Following all environmental regulations.",
+              "image": "https://images.unsplash.com/photo-1546026423-cc4642628d2b?w=800&h=600&fit=crop",
+              "narration": "Clean water is essential for health and agriculture. Prevention of contamination is key."
+            }
+          ],
+          "quiz": {
+            "id": 8,
+            "title": "Water Conservation Quiz",
+            "passing_score": 80,
+            "time_limit": 300,
+            "questions": [
+              {
+                "id": 31,
+                "question": "Which irrigation method is most water-efficient?",
+                "options": [
+                  "Flood irrigation",
+                  "Sprinkler irrigation",
+                  "Drip irrigation",
+                  "Furrow irrigation"
+                ],
+                "correct_answer": 2,
+                "explanation": "Drip irrigation delivers water directly to plant roots, minimizing waste and evaporation."
+              },
+              {
+                "id": 32,
+                "question": "Buffer zones near water bodies help to:",
+                "options": [
+                  "Increase crop yields",
+                  "Reduce labor costs",
+                  "Prevent contamination",
+                  "Improve soil texture"
+                ],
+                "correct_answer": 2,
+                "explanation": "Buffer zones filter pollutants and prevent chemicals from reaching water bodies."
+              },
+              {
+                "id": 33,
+                "question": "Mulching helps water conservation by:",
+                "options": [
+                  "Increasing rainfall",
+                  "Reducing evaporation",
+                  "Cleaning groundwater",
+                  "Filtering chemicals"
+                ],
+                "correct_answer": 1,
+                "explanation": "Mulch covers soil and reduces water evaporation, keeping soil moist longer."
+              }
+            ]
+          }
+        },
+        {
+          "id": 9,
+          "title": "Sustainable Agriculture Practices",
+          "order": 3,
+          "slides": [
+            {
+              "id": 25,
+              "type": "intro",
+              "title": "Building a Sustainable Future",
+              "content": "Sustainable agriculture meets current needs while preserving resources for future generations. It balances environmental health, economic profitability, and social equity for long-term success.",
+              "image": "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?w=800&h=600&fit=crop",
+              "narration": "Sustainable agriculture ensures we can continue farming while protecting our planet for future generations."
+            },
+            {
+              "id": 26,
+              "type": "content",
+              "title": "Soil Health & Conservation",
+              "content": "Healthy soil is the foundation of sustainable agriculture: Use cover crops to prevent erosion, Rotate crops to maintain soil fertility, Apply organic matter to improve soil structure, Minimize tillage to preserve soil organisms, and Test soil regularly to monitor health.",
+              "image": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=800&h=600&fit=crop",
+              "narration": "Healthy soil is the foundation of sustainable agriculture and environmental protection."
+            },
+            {
+              "id": 27,
+              "type": "content",
+              "title": "Integrated Pest Management",
+              "content": "IPM reduces pesticide use through: Biological control using beneficial insects, Cultural practices like crop rotation, Mechanical controls such as traps, Monitoring pest populations regularly, Using pesticides only when necessary, and Choosing selective, less toxic products.",
+              "image": "https://images.unsplash.com/photo-1551782450-17144efb9c50?w=800&h=600&fit=crop",
+              "narration": "Integrated Pest Management protects crops while minimizing environmental impact."
+            }
+          ],
+          "quiz": {
+            "id": 9,
+            "title": "Sustainable Agriculture Quiz",
+            "passing_score": 80,
+            "time_limit": 300,
+            "questions": [
+              {
+                "id": 34,
+                "question": "What is the main goal of sustainable agriculture?",
+                "options": [
+                  "Maximum short-term profit",
+                  "Using the most pesticides",
+                  "Balancing environment, economy, and society",
+                  "Growing only one type of crop"
+                ],
+                "correct_answer": 2,
+                "explanation": "Sustainable agriculture balances environmental health, economic viability, and social equity."
+              },
+              {
+                "id": 35,
+                "question": "Cover crops are used primarily to:",
+                "options": [
+                  "Generate immediate income",
+                  "Prevent soil erosion",
+                  "Attract more pests",
+                  "Use more water"
+                ],
+                "correct_answer": 1,
+                "explanation": "Cover crops protect soil from erosion and improve soil health and fertility."
+              },
+              {
+                "id": 36,
+                "question": "IPM stands for:",
+                "options": [
+                  "Immediate Pest Management",
+                  "Integrated Pest Management",
+                  "International Pest Management",
+                  "Individual Pest Management"
+                ],
+                "correct_answer": 1,
+                "explanation": "IPM stands for Integrated Pest Management, combining multiple control strategies."
+              }
+            ]
+          }
+        }
+      ],
+      "final_exam": {
+        "id": 3,
+        "title": "Environmental Protection Final Examination",
+        "passing_score": 85,
+        "time_limit": 1800,
+        "questions": [
+          {
+            "id": 37,
+            "question": "The waste hierarchy prioritizes:",
+            "options": [
+              "Recycling over reduction",
+              "Disposal over reuse",
+              "Reduction over reuse and recycling",
+              "Incineration over recycling"
+            ],
+            "correct_answer": 2,
+            "explanation": "The waste hierarchy prioritizes reduction first, then reuse, then recycling."
+          },
+          {
+            "id": 38,
+            "question": "The most water-efficient irrigation method is:",
+            "options": [
+              "Flood irrigation",
+              "Sprinkler systems",
+              "Drip irrigation",
+              "Hand watering"
+            ],
+            "correct_answer": 2,
+            "explanation": "Drip irrigation delivers water directly to roots with minimal waste."
+          },
+          {
+            "id": 39,
+            "question": "Buffer zones near water bodies:",
+            "options": [
+              "Increase water consumption",
+              "Prevent contamination of water sources",
+              "Reduce crop yields",
+              "Require more pesticides"
+            ],
+            "correct_answer": 1,
+            "explanation": "Buffer zones filter pollutants and protect water quality."
+          },
+          {
+            "id": 40,
+            "question": "Sustainable agriculture aims to balance:",
+            "options": [
+              "Only environmental concerns",
+              "Only economic profits",
+              "Environment, economy, and social equity",
+              "Only current generation needs"
+            ],
+            "correct_answer": 2,
+            "explanation": "Sustainable agriculture balances environmental, economic, and social factors."
+          },
+          {
+            "id": 41,
+            "question": "Integrated Pest Management (IPM) emphasizes:",
+            "options": [
+              "Using maximum pesticides",
+              "Combining multiple control strategies",
+              "Only biological controls",
+              "Ignoring pest problems"
+            ],
+            "correct_answer": 1,
+            "explanation": "IPM combines biological, cultural, mechanical, and chemical controls strategically."
+          }
+        ]
+      }
+    }
+  ],
+  "progress": [
+    {
+      "id": 1,
+      "user_id": 6,
+      "course_id": 1,
+      "slides_completed": 5,
+      "quiz_score": 100,
+      "completed_at": "2025-07-25T14:30:00Z",
+      "created_at": "2025-07-20T09:00:00Z"
+    },
+    {
+      "id": 2,
+      "user_id": 6,
+      "course_id": 2,
+      "slides_completed": 2,
+      "quiz_score": 0,
+      "completed_at": null,
+      "created_at": "2025-07-26T10:15:00Z"
+    },
+    {
+      "id": 3,
+      "user_id": 7,
+      "course_id": 1,
+      "slides_completed": 3,
+      "quiz_score": 0,
+      "completed_at": null,
+      "created_at": "2025-07-28T11:00:00Z"
+    },
+    {
+      "id": 4,
+      "user_id": 7,
+      "course_id": 3,
+      "slides_completed": 6,
+      "quiz_score": 85,
+      "completed_at": "2025-07-30T16:45:00Z",
+      "created_at": "2025-07-29T08:30:00Z"
+    }
+  ],
+  "certificates": [
+    {
+      "id": 1,
+      "user_id": 6,
+      "course_id": 1,
+      "certificate_path": "/certificates/John_Doe_Safe_Use_of_Pesticides_20250725.pdf",
+      "issued_at": "2025-07-25T14:35:00Z"
+    },
+    {
+      "id": 2,
+      "user_id": 7,
+      "course_id": 3,
+      "certificate_path": "/certificates/Jane_Smith_Personal_Protective_Equipment_20250730.pdf",
+      "issued_at": "2025-07-30T16:50:00Z"
+    }
+  ],
+  "translations": {
+    "en": {
+      "ui.welcome": "Welcome",
+      "ui.your_courses": "Your Courses",
+      "ui.continue_course": "Continue Course",
+      "ui.start_course": "Start Course",
+      "ui.logout": "Logout",
+      "ui.next": "Next",
+      "ui.previous": "Previous",
+      "ui.submit_answer": "Submit Answer",
+      "ui.download_certificate": "Download Certificate",
+      "ui.congratulations": "Congratulations!",
+      "ui.progress": "Progress",
+      "ui.completed": "Completed",
+      "ui.not_started": "Not Started",
+      "ui.in_progress": "In Progress",
+      "course.safe_use_of_pesticides": "Safe Use of Pesticides",
+      "course.fire_safety_basics": "Fire Safety Basics"
+    },
+    "zu": {
+      "ui.welcome": "Siyakwamukela",
+      "ui.your_courses": "Izifundo Zakho",
+      "ui.continue_course": "Qhubeka Nesifundo",
+      "ui.start_course": "Qala Isifundo",
+      "ui.logout": "Phuma",
+      "ui.next": "Okulandelayo",
+      "ui.previous": "Okwangaphambili",
+      "ui.submit_answer": "Thumela Impendulo",
+      "ui.download_certificate": "Landa Isitifiketi",
+      "ui.congratulations": "Siyakuhalalisela!",
+      "ui.progress": "Inqubekelaphambili",
+      "ui.completed": "Kuqediwe",
+      "ui.not_started": "Akukaqalwa",
+      "ui.in_progress": "Kuyaqhubeka",
+      "course.safe_use_of_pesticides": "Ukusetshenziswa Kokuphephile Kwemithi",
+      "course.fire_safety_basics": "Izisekelo Zokuphepha Komlilo"
+    },
+    "xh": {
+      "ui.welcome": "Wamkelekile",
+      "ui.your_courses": "Izifundo Zakho",
+      "ui.continue_course": "Qhubekeka Nesifundo",
+      "ui.start_course": "Qala Isifundo",
+      "ui.logout": "Phuma",
+      "ui.next": "Okulandelayo",
+      "ui.previous": "Okwangaphambili",
+      "ui.submit_answer": "Thumela Impendulo",
+      "ui.download_certificate": "Khuphela Isatifikethi",
+      "ui.congratulations": "Siyakuvuyela!",
+      "ui.progress": "Inkqubela",
+      "ui.completed": "Kugqityiwe",
+      "ui.not_started": "Akukaqalwanga",
+      "ui.in_progress": "Kuyaqhubeka"
+    },
+    "af": {
+      "ui.welcome": "Welkom",
+      "ui.your_courses": "Jou Kursusse",
+      "ui.continue_course": "Gaan voort met Kursus",
+      "ui.start_course": "Begin Kursus",
+      "ui.logout": "Teken Uit",
+      "ui.next": "Volgende",
+      "ui.previous": "Vorige",
+      "ui.submit_answer": "Stuur Antwoord",
+      "ui.download_certificate": "Laai Sertifikaat Af",
+      "ui.congratulations": "Gelukwense!",
+      "ui.progress": "Vordering",
+      "ui.completed": "Voltooid",
+      "ui.not_started": "Nie Begin Nie",
+      "ui.in_progress": "Besig"
+    }
+  },
+  "system_stats": {
+    "total_learners": 5,
+    "total_clients": 3,
+    "total_courses": 5,
+    "certificates_issued": 2,
+    "active_licenses": 2,
+    "expired_licenses": 1,
+    "completions_last_30_days": 2,
+    "active_learners_last_30_days": 2
+  }
+}

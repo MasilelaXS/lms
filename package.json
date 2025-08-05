@@ -1,0 +1,86 @@
+{
+  "name": "hse-micro-learning-platform",
+  "displayName": "HSE Micro-Learning Platform",
+  "description": "Comprehensive Health, Safety & Environmental micro-learning platform for farm workers and unschooled laborers with multilingual support and ISO compliance",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "author": {
+    "name": "HSE Learning Solutions",
+    "email": "support@hselearning.co.za",
+    "url": "https://hselearning.co.za"
+  },
+  "license": "Commercial",
+  "homepage": "https://hselearning.co.za",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hselearning/micro-learning-platform.git"
+  },
+  "bugs": {
+    "url": "https://github.com/hselearning/micro-learning-platform/issues",
+    "email": "support@hselearning.co.za"
+  },
+  "keywords": [
+    "hse",
+    "health-safety",
+    "environmental-training",
+    "micro-learning",
+    "multilingual",
+    "farm-workers",
+    "agricultural-safety",
+    "iso-14001",
+    "iso-45001",
+    "south-africa",
+    "react",
+    "typescript",
+    "progressive-learning"
+  ],
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "eslint .",
+    "preview": "vite preview",
+    "type-check": "tsc --noEmit",
+    "clean": "rm -rf dist node_modules/.vite",
+    "analyze": "npx vite-bundle-analyzer"
+  },
+  "dependencies": {
+    "@radix-ui/react-alert-dialog": "^1.1.14",
+    "@radix-ui/react-avatar": "^1.1.10",
+    "@radix-ui/react-dialog": "^1.1.14",
+    "@radix-ui/react-dropdown-menu": "^2.1.15",
+    "@radix-ui/react-navigation-menu": "^1.2.13",
+    "@radix-ui/react-progress": "^1.1.7",
+    "@radix-ui/react-select": "^2.2.5",
+    "@radix-ui/react-slot": "^1.2.3",
+    "@radix-ui/react-tabs": "^1.1.12",
+    "@tailwindcss/vite": "^4.1.11",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.536.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-router-dom": "^7.7.1",
+    "tailwind-merge": "^3.3.1",
+    "tailwindcss": "^4.1.11"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.30.1",
+    "@types/node": "^24.1.0",
+    "@types/react": "^19.1.8",
+    "@types/react-dom": "^19.1.6",
+    "@vitejs/plugin-react": "^4.6.0",
+    "eslint": "^9.30.1",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "eslint-plugin-react-refresh": "^0.4.20",
+    "globals": "^16.3.0",
+    "tw-animate-css": "^1.3.6",
+    "typescript": "~5.8.3",
+    "typescript-eslint": "^8.35.1",
+    "vite": "^7.0.4"
+  }
+}

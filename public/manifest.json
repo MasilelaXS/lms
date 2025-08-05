@@ -1,0 +1,108 @@
+{
+  "name": "HSE Micro-Learning Platform",
+  "short_name": "HSE Learning",
+  "description": "Professional Health, Safety & Environmental training platform for farm workers with multilingual support and ISO compliance",
+  "version": "1.0.0",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#16a34a",
+  "background_color": "#ffffff",
+  "lang": "en",
+  "scope": "/",
+  
+  "icons": [
+    {
+      "src": "/vite.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  
+  "categories": [
+    "education",
+    "training",
+    "safety",
+    "agriculture",
+    "health"
+  ],
+  
+  "screenshots": [
+    {
+      "src": "/screenshots/learner-dashboard.png",
+      "sizes": "375x812",
+      "type": "image/png",
+      "label": "Learner Dashboard - Mobile view for farm workers"
+    },
+    {
+      "src": "/screenshots/course-content.png", 
+      "sizes": "375x812",
+      "type": "image/png",
+      "label": "Course Content - Interactive learning with images"
+    },
+    {
+      "src": "/screenshots/admin-dashboard.png",
+      "sizes": "1200x800", 
+      "type": "image/png",
+      "label": "Admin Dashboard - Complete management interface"
+    }
+  ],
+  
+  "shortcuts": [
+    {
+      "name": "My Courses",
+      "url": "/courses",
+      "description": "Access your assigned training courses",
+      "icons": [
+        {
+          "src": "/icons/courses.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Certificates",
+      "url": "/certificates", 
+      "description": "View and download your certificates",
+      "icons": [
+        {
+          "src": "/icons/certificates.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Admin Panel",
+      "url": "/admin",
+      "description": "System administration dashboard",
+      "icons": [
+        {
+          "src": "/icons/admin.png",
+          "sizes": "96x96", 
+          "type": "image/png"
+        }
+      ]
+    }
+  ],
+  
+  "related_applications": [],
+  "prefer_related_applications": false,
+  
+  "protocol_handlers": [
+    {
+      "protocol": "web+hse",
+      "url": "/course?id=%s"
+    }
+  ],
+  
+  "edge_side_panel": {
+    "preferred_width": 400
+  },
+  
+  "launch_handler": {
+    "client_mode": "focus-existing"
+  }
+}
